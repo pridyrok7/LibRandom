@@ -1,0 +1,2 @@
+# LibRandom
+LibRandom in JS
